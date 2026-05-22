@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+bin/
+obj/
+.venv/
+.vs/
+.env
+dev-server.log
